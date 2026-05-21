@@ -1,0 +1,7 @@
+venv/
+datasets/
+models/
+__pycache__/
+*.pyc
+uploads/
+static/uploads/
